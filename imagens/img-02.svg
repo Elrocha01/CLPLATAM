@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+ <linearGradient id="g" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#976016"/><stop offset=".32" stop-color="#f5c253"/><stop offset=".51" stop-color="#fff1ac"/><stop offset=".66" stop-color="#a46515"/><stop offset=".85" stop-color="#f9d473"/><stop offset="1" stop-color="#975c14"/></linearGradient>
+ <radialGradient id="b"><stop stop-color="#203656"/><stop offset="1" stop-color="#071323"/></radialGradient>
+ <path id="top" d="M32 101a68 68 0 0 1 136 0"/><path id="btm" d="M25 102a75 75 0 0 0 150 0"/>
+</defs>
+<polygon points="198.00,100.00 188.24,111.62 194.66,125.36 182.23,134.06 184.87,149.00 170.61,154.18 169.30,169.30 154.18,170.61 149.00,184.87 134.06,182.23 125.36,194.66 111.62,188.24 100.00,198.00 88.38,188.24 74.64,194.66 65.94,182.23 51.00,184.87 45.82,170.61 30.70,169.30 29.39,154.18 15.13,149.00 17.77,134.06 5.34,125.36 11.76,111.62 2.00,100.00 11.76,88.38 5.34,74.64 17.77,65.94 15.13,51.00 29.39,45.82 30.70,30.70 45.82,29.39 51.00,15.13 65.94,17.77 74.64,5.34 88.38,11.76 100.00,2.00 111.62,11.76 125.36,5.34 134.06,17.77 149.00,15.13 154.18,29.39 169.30,30.70 170.61,45.82 184.87,51.00 182.23,65.94 194.66,74.64 188.24,88.38" fill="url(#g)"/><circle cx="100" cy="100" r="83" fill="url(#g)" stroke="#593611" stroke-width="1.5"/><circle cx="100" cy="100" r="64" fill="url(#b)" stroke="#8c5613" stroke-width="2"/>
+<g fill="#132137" font-family="Arial,sans-serif" font-weight="800" letter-spacing="2.6" text-anchor="middle"><text font-size="17"><textPath href="#top" startOffset="50%">GARANTÍA</textPath></text><text font-size="10"><textPath href="#btm" startOffset="50%">COMPRA PROTEGIDA</textPath></text></g>
+<g fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 60l28 10v24c0 23-12 37-28 47-16-10-28-24-28-47V70z"/><path d="m86 96 10 10 19-23"/></g>
+<path d="M22 97l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1zm156 0 2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z" fill="#152137"/>
+</svg>
